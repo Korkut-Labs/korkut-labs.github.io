@@ -1,0 +1,7 @@
+KORKUT LABS — 7 DİLLİ SİTE / TASLAK v0.3
+1. KorkutLabs-Policy-v03 klasöründeki index.html dosyasını aç.
+2. Ana sayfada ve dört politika sayfasında dil menüsünü dene.
+3. Mevcut dosyaları silme; nihai metinler onaylandığında aynı konumlara güncellenmiş dosyaları yükle.
+4. edgetune klasörü korunmalıdır. GitHub README.md dosyasına dokunma.
+5. Politika taslakları hukuki inceleme, sorumlu kimliği, hukuki dayanak, aktarım ve hak başvuru süreçleri kesinleşmeden nihai olarak yayınlanmamalı. Çeviriler profesyonel hukuki incelemeden geçmedi.
+Kontrol: JavaScript sözdizimi, 35 sayfa/dil mantık testi (sahte DOM), yerel dosya bağlantıları. Tarayıcı testi ortam kısıtlaması nedeniyle yapılamadı.
